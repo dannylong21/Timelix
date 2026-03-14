@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="./src/output.css" rel="stylesheet"> 
+    <title>Timelix</title>
+</head>
+<body class="bg-[#FAF7F2]">
+    <div class="header h-fit w-screen flex justify-start">
+        <img src="./imgs/Timelix_Text_Logo.png" class="h-30.5"/>
+    </div>
+    <div id="loginUI" class="shadow-2xl rounded-md h-fit w-fit flex flex-col justify-center m-auto bg-linear-to-b from-blue-200 via-gray-50 to-zinc-50">
+    <div class="header p-5 flex flex-col items-center">
+        <img src="./imgs/loginGoogleBlack.png" class=" bg-white rounded-[100%] shadow-xl p-2"/>
+        <p class="font-semibold font-sans text-[20px] mt-5 mb-2">Sign in with email</p>
+        <p class="w-105 text-center text-[11px] text-gray-700 font-sans">Make sure to use your company username/email in order to sign in.</p>
+    </div>
+    <form id="loginForm" class="flex flex-col m-auto gap-2" action="/">
+
+        <div class="usernameDiv flex bg-gray-100 rounded-lg items-center p-1">
+            <label for="username"><img src="./imgs/mail.png" /></label>
+            <input type="text" id="username" name="username" class="m-1 " placeholder="Email" autocomplete="off">
+        </div>
+
+        <div class="usernameDiv flex bg-gray-100 rounded-lg items-center p-1">
+            <label for="password" class="bg-transparent"><img src="./imgs/lockpassword.png" /></label>
+            <input type="password" id="password" name="password" class="m-1" placeholder="Password">
+        </div>
+    </form>
+</div>
+</body>
+</html>
